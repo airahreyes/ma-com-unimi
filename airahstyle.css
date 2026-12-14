@@ -1,0 +1,163 @@
+:root {
+  --blue: #003366;
+  --light-blue: #3b6998;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: Georgia, serif;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 31, 64, 0.62), rgba(0, 51, 102, 0.48)), url("./imgs/torrevelasca.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.minerva {
+  width: 95px;
+}
+
+.top-menu {
+  display: flex;
+  gap: 28px;
+}
+
+.top-menu a {
+  color: var(--white);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.8px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.top-menu a:hover {
+  border-bottom: 2px solid white;
+}
+
+.hero-text {
+  max-width: 800px;
+  padding: 0 20px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero-text h1 {
+  font-family: Georgia, serif;
+  font-size: 4.5rem;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+}
+
+.hero-text h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 1.6rem;
+  margin: 0 0 30px 0;
+}
+
+.bottone {
+  display: inline-block;
+  padding: 14px 34px;
+  border: 1.5px solid white;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--white);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.bottone:hover {
+  background-color: white;
+  color: var(--blue);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.barra {
+  width: 100%;
+  background-color: var(--blue);
+  text-align: center;
+  padding: 22px 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.barra a {
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: color 0.25s ease;
+}
+
+.barra a:hover {
+  color: #9ec5fe;
+}
+
+.container{
+  background-color: var(--blue);
+  color: white;
+  max-width: 100%;
+  padding: 40px 20px;
+}
+
+
+.extra {
+  width: 100%;
+  padding: 50px 5%;
+  text-align: center;
+  background: white;
+}
+
+.media {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.media iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border: 0;
+}
